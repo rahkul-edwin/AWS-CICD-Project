@@ -1,0 +1,75 @@
+
+
+/* Reset default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main website design */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    text-align: center;
+}
+
+/* Header design */
+header {
+    background-color: #183153;
+    color: white;
+    padding: 45px 20px;
+}
+
+header h1 {
+    margin-bottom: 15px;
+}
+
+/* Navigation bar */
+nav {
+    background-color: #2563eb;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Website sections */
+section {
+    padding: 45px 20px;
+}
+
+section h2 {
+    margin-bottom: 15px;
+}
+
+/* Button design */
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    margin-top: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #183153;
+}
+
+/* Footer design */
+footer {
+    background-color: #183153;
+    color: white;
+    padding: 20px;
+}
